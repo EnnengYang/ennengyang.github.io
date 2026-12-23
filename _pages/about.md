@@ -37,6 +37,11 @@ I am honored to work closely with [Assoc. Prof. Li Shen](https://sites.google.co
 
 # 👏 News
 
+<!-- 
+<li>2026.12: Three of our papers have been accepted by ICLR 2027.</li>
+<li>2026.12: Three of our papers have been accepted by AAAI 2027.</li>
+-->
+
 <ul class="projects-box" id="projects-box">
 <li>2026.11: One paper on model merging has been accepted by IJCV 2026.</li>
 <li>2026.09: Three of our papers have been accepted by NeurIPS 2026.</li>
